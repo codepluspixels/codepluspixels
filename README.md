@@ -32,7 +32,7 @@ Historical Detective Fiction Series
 ### Flying Sandal Digital Platform
 Website · Mobile App · Product Design · UX/UI · Development
 
-### Mr Nose — Perfume Adviser
+### Mr Nose - Perfume Adviser
 Web App · Mobile App · Product Design · UX/UI · Development
 
 ### 03 - AI DEVELOPMENT
